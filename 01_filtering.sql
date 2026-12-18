@@ -1,0 +1,1 @@
+-- Exercise 1: approved loans over 10,000 EUR
