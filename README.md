@@ -1,4 +1,4 @@
-# sql-finance-practice
+# SQL-finance-practice
 SQL exercises applied to vehicle finance data
 
 In this repository I practice SQL queries for financial analysis: filtering, aggregations, joins and window functions.
